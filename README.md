@@ -23,3 +23,32 @@ Database: MySQL
 ### Приклад авторизації
 Для захищених маршрутів (наприклад, /api/profile) необхідно передавати токен у заголовку запиту:
 Authorization: Bearer {token}
+
+
+## 🔗 Посилання на проєкт
+
+* **GitHub Репозиторій:** [https://github.com/sergey12758-cloud/app-test](https://github.com/sergey12758-cloud/app-test)
+
+---
+
+## 🚀 Прямі посилання для перевірки в браузері
+
+Якщо проєкт запущено локально (наприклад, через `php artisan serve` на порту 8000), ви можете перейти за цими посиланнями:
+
+* 🏠 **Головна сторінка:** [http://localhost:8000](http://localhost:8000)
+* 📝 **Сторінка реєстрації:** [http://localhost:8000/register](http://localhost:8000/register)
+* 🔑 **Сторінка авторизації:** [http://localhost:8000/login](http://localhost:8000/login)
+* 👤 **Мій профіль:** [http://localhost:8000/profile](http://localhost:8000/profile)
+* 📄 **Документація:** [http://localhost:8000/readme](http://localhost:8000/readme)
+
+---
+
+## 🛠️ Інструкція із запуску проєкту (Локально)
+
+### 1. Клонування та залежності
+```bash
+git clone [https://github.com/sergey12758-cloud/app-test.git](https://github.com/sergey12758-cloud/app-test.git)
+cd app-test
+composer install
+npm install
+npm run dev
